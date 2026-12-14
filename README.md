@@ -1,4 +1,4 @@
-# Delhivery Mirganj Tools
+# Mirganj Rider Tools
 
 Android app for delivery riders — cash counter, QR/barcode generator with camera scan, WhatsApp message tool, daily earning tracker, khata, billing and GST calculator.
 
